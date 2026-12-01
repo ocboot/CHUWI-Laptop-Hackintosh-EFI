@@ -1,0 +1,28 @@
+{
+  "repo": "CHUWI-Laptop-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "CHUWI Laptop",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for CHUWI Laptop (1 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "chuwi"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/CHUWI/UBook XPro i7-7Y75",
+      "slug": "chuwi-ubook-xpro-i7-7y75-efi",
+      "title_en": "CHUWI UBook XPro i7-7Y75",
+      "folder": "CHUWI-UBook-XPro-i7-7Y75",
+      "version": "1.0.8"
+    }
+  ]
+}
