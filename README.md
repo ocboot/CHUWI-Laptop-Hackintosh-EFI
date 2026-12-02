@@ -17,7 +17,7 @@
 
 ## Supported Models
 
-- **CHUWI UBook XPro i7-7Y75** — [EFI Download](https://github.com/ocboot/CHUWI-Laptop-Hackintosh-EFI/releases/download/latest/CHUWI-UBook-XPro-i7-7Y75-EFI.7z) · [Details](https://ocboot.com/chuwi-ubook-xpro-i7-7y75-efi/)
+- **CHUWI UBook XPro i7-7Y75** — [EFI Download](https://github.com/ocboot/CHUWI-Laptop-Hackintosh-EFI/releases/download/latest/CHUWI-UBook-XPro-i7-7Y75-EFI.7z) · [Details](https://ocboot.com/chuwi-ubook-xpro-i7-7y75-hackintosh-efi/)
 
 ## Installation Guide
 
